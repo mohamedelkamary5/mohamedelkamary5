@@ -67,15 +67,22 @@ I'm a **Senior Frontend Engineer** with 5+ years of experience building producti
 
 ---
 
-## 📊 GitHub Stats
+## 🌟 Featured Project
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedelkamary5&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="Mohamed's GitHub stats" />
-</p>
+### [Personal Portfolio Website](https://github.com/mohamedelkamary5/mohamedelkamary5.github.io)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedelkamary5&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
-</p>
+A modern portfolio website built with pure HTML, CSS, and JavaScript — no frameworks, no build step.
+
+**Features:**
+- 🌓 Light & Dark theme with system preference detection
+- 🌐 Bilingual support (English & Arabic with RTL)
+- 📱 Fully responsive mobile-first design
+- ♿ WCAG AA accessible
+- ⚡ Optimized for performance (Lighthouse 95+)
+
+**Tech Stack:** HTML5, CSS3, JavaScript (ES6+)
+
+[**🔗 Live Demo**](https://mohamedelkamary5.github.io) · [**📂 Source Code**](https://github.com/mohamedelkamary5/mohamedelkamary5.github.io)
 
 ---
 
